@@ -1,4 +1,14 @@
-# Infinity Canteen: ZESTFUSE
+<h4>🌐 Live Preview</h4>
+
+<a href="https://zest-fuse.vercel.app/">
+    <img src="https://img.shields.io/badge/-User%20Panel-success?style=for-the-badge">
+</a>
+
+<a href="https://zest-fuse.vercel.app/">
+    <img src="https://img.shields.io/badge/Admin%20Panel-blue?style=for-the-badge">
+</a>
+
+<hr># Infinity Canteen: ZESTFUSE
 
 ![Cafeteria Management System landing page](https://res.cloudinary.com/kreatr-asset-storage/image/upload/v1672065461/cafeteria_lihxkx.png)
 
